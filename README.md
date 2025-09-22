@@ -70,7 +70,7 @@ This project replicates core YouTube functionalities such as **video browsing, a
 ### Steps
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/yt-clone.git
+   git clone https://github.com/Aditya-MC/Capstone_Youtube_Clone.git
    cd yt-clone
    
 **Setup Backend**
